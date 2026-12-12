@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>misnomer.tv</title>
+	<link href="style.css" rel="stylesheet"/>
+	<script type="module" src="components/video-controls.js"></script>
+</head>
+<body>
+    <nav id="controls" class="fixed">
+        <video-controls for="player" mute volume fullscreen></video-controls>
+    </nav>
+    <div class="flex flex-center">
+        <video id="player" class="w-full" preload="metadata" autoplay muted playsinline
+               data-media-src="video/VIDEOBREAKS19.mp4"></video>
+    </div>
+    <script type="module">
+        import { mediaUrl } from './config.js';
+        for (const el of document.querySelectorAll('[data-media-src]')) {
+            el.src = mediaUrl(el.dataset.mediaSrc);
+        }
+    </script>
+</body>
+</html>

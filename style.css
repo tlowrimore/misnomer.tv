@@ -1,0 +1,61 @@
+:root {
+    --primary-bg-color: #000000;
+
+    /* <video-controls> theme */
+    --vc-fg: #ffffff;
+    --vc-bg: rgb(0 0 0 / 0.6);
+    --vc-accent: magenta;
+    --vc-gap: 0.75rem;
+    --vc-icon-size: 1.5rem;
+}
+
+/* BEGIN RESETS */
+*:not(dialog) {
+  margin: 0;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+/* END RESETS */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    background: var(--primary-bg-color);
+}
+
+.fixed {
+    position: fixed;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-center {
+    justify-content: center;
+    align-items: center;
+}
+
+.w-full {
+    width: 100%;
+}
+
+#controls {
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 1;
+}
